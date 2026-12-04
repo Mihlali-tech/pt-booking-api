@@ -1,2 +1,1 @@
-# pt-booking-api
-Appointment booking REST API for independent personal trainers—handles session slots, bookings, reschedules, cancellations, and conflict validation
+A REST API designed for an independent personal trainer moving away from scattered chat bookings. Clients can browse available training sessions, check open time slots, book appointments, reschedule, and cancel—with built-in rules to prevent double-bookings and past-date bookings.
